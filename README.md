@@ -207,3 +207,7 @@ uv run ruff check .
 The scoring-parity test skips unless the `parity` extra is installed. See
 [docs/TESTING.md](docs/TESTING.md) for the test tiers, the dependency fence and
 the dev-server suite.
+
+## License
+
+The code is under the [MIT License](LICENSE).
